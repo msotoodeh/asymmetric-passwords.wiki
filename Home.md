@@ -7,12 +7,12 @@ Asymmetric Passwords is a project designed to "make passwords private". Traditio
 This library implements cryptographic mechanisms allowing password verification to leverage asymmetric principles—decoupling the secret known by the user from the verification data stored by the server.
 Core Features & Multi-Language Support
 
-    Client-Side Privacy: The server never learns the user's raw password or a standard traditional hash that can be cracked offline if leaked.
+**Client-Side Privacy**: The server never learns the user's raw password or a standard traditional hash that can be cracked offline if leaked.
 
-    Asymmetric Verification: Utilizing public/private key cryptography paradigms applied to password authentication, ensuring that possession of the verifier on the server-side does not allow an attacker (or compromised server) to impersonate the user or recover the password.
+**Asymmetric Verification**: Utilizing public/private key cryptography paradigms applied to password authentication, ensuring that possession of the verifier on the server-side does not allow an attacker (or compromised server) to impersonate the user or recover the password.
 
-    Supported Languages:
+## Supported Languages:
 
-        C++: Portable, high-performance C++ implementation suitable for backend servers, embedded systems, or native client applications.
+**C++**: Portable, high-performance C++ implementation suitable for backend servers, embedded systems, or native client applications.
 
-        JavaScript: Native client-side Web/JavaScript implementation allowing direct integration into browser-based web applications and web pages.
+**JavaScript**: Native client-side Web/JavaScript implementation allowing direct integration into browser-based web applications and web pages.
